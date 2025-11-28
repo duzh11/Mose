@@ -1,0 +1,52 @@
+[project]
+name = "neuris-semantic"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torch==1.13.1",
+    "torchaudio==0.13.1",
+    "torchvision==0.14.1",
+    "addict==2.4.0",
+    "icecream==2.1.0",
+    "imgaug==0.4.0",
+    "ipdb==0.13.9",
+    "ipython==7.27.0",
+    "jedi==0.18.0",
+    "jupyter==1.0.0",
+    "lpips",
+    "matplotlib==3.4.3",
+    "numba",
+    "numpy",
+    "open3d==0.16.0.0",
+    "plyfile==0.7.4",
+    "prefetch-generator==1.0.1",
+    "pycuda",
+    "pyembree",
+    "pyglet==1.5.21",
+    "pyhocon==0.3.57",
+    "pyopengl==3.1.0",
+    "pyrender",
+    "pyyaml==5.4.1",
+    "PyMCubes==0.1.2",
+    "scikit-image==0.19.2",
+    "scikit-learn==1.0",
+    "scipy",
+    "setuptools",
+    "tensorboard",
+    "tensorboardX",
+    "termcolor==1.1.0",
+    "tqdm==4.62.2",
+    "trimesh",
+]
+
+[[tool.uv.index]]
+name = "pytorch-cu117"
+url = "https://download.pytorch.org/whl/cu117"
+explicit = true
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cu117", marker = "sys_platform == 'linux'" },]
+torchvision = [{ index = "pytorch-cu117", marker = "sys_platform == 'linux'" },]
+torchaudio = [{ index = "pytorch-cu117", marker = "sys_platform == 'linux'" },]

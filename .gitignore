@@ -1,0 +1,7 @@
+__pycache__/
+.vscode/
+rendering/
+video_poses/
+Data/
+exps/
+.venv/
